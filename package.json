@@ -15,7 +15,7 @@
     "@mui/styled-engine-sc": "^5.14.6",
     "@reduxjs/toolkit": "^1.9.5",
     "autoprefixer": "10.4.14",
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "bootstrap": "^5.3.1",
     "chart.js": "^4.3.3",
     "eslint": "8.46.0",
